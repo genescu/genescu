@@ -28,7 +28,7 @@ Every repository below shows how it is tested, with the numbers from the latest 
 - **[responsive-shop-template](https://github.com/genescu/responsive-shop-template)** — Static responsive shop front end on Bootstrap 5.3, no jQuery and no build step.<br>
   _W3C validator: 0 errors · axe-core WCAG 2.2 AA: 0 violations at 390, 744 and 1440 px_
 - **[freight-dispatch-board](https://github.com/genescu/freight-dispatch-board)** — Symfony 7.4 / PHP 8.4 dispatch board: shipments move through a guarded life cycle and appear live in every open browser over Mercure; REST API with OpenAPI, one `docker compose up`.<br>
-  _PHPStan level max · 103 tests, 26 of them on PostgreSQL 17 · mutation score 98 % · Deptrac layer rules · Playwright + axe at 390, 744 and 1440 px_
+  _PHPStan level max · 117 tests, 27 of them on PostgreSQL 17 · mutation score 98 % · Deptrac layer rules · Playwright + axe at 390, 744 and 1440 px_
 
 <p>
   <a href="https://github.com/genescu/shopware-quick-order"><img src="assets/shopware-quick-order.png" alt="shopware-quick-order: quick order form with live product suggestions" width="49%"></a>
